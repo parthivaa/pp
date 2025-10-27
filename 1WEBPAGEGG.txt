@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Made Joy</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff6f3;
+    }
+
+    header {
+      background-color: #a8e6cf;
+      padding: 20px;
+      text-align: left;
+      border-bottom: 2px solid #333;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      color: #333;
+    }
+
+    nav {
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    nav a:hover {
+      color: #007b5e;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: #d9f7f0;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+      width: 200px;
+      padding: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      background-color: #a8e6cf;
+      text-align: center;
+      padding: 15px;
+      border-top: 2px solid #333;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Home Made Joy</h1>
+    <p>Bringing handmade happiness to your doorstep</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Login</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <img src="https://i.ibb.co/6nGdfjK/accessories.jpg" alt="Accessories" />
+      <p>Accessories</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ibb.co/2N1fV9g/eco.jpg" alt="Eco-friendly Products" />
+      <p>Eco-friendly Products</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ibb.co/b2WykY9/gifts.jpg" alt="Gifts" />
+      <p>Gifts</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ibb.co/Y2RjFCQ/home-decor.jpg" alt="Home Decor" />
+      <p>Home Decor</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Home Made Joy. All rights reserved.
+  </footer>
+</body>
+</html>

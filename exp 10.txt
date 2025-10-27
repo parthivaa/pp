@@ -1,0 +1,38 @@
+PrevCount.js
+import React, { useState, useRef, useEffect } from 'react';
+function CountPrev() {
+const [count, setCount] = useState(0);
+const prevCountRef = useRef();
+useEffect(() => {
+prevCountRef.current = count;
+}, [count]);
+return (
+<div>
+<p>Current count: {count}</p>
+<p>Previous count: {prevCountRef.current}</p>
+<button onClick={() => setCount(count + 1)}>Increment</button>
+</div>
+);
+}
+export default CountPrev;
+
+
+
+
+
+
+
+
+
+App.js:
+import React from 'react';
+import CountPrev from './CountPrev'; // Adjust the path if needed
+function App() {
+return (
+<div className="App">
+<h1>React Counter with Previous Value</h1>
+<CountPrev />
+</div>
+);
+}
+export default App;

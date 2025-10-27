@@ -1,0 +1,240 @@
+Home.js 
+import React from 'react';
+
+function Home() {
+  return (
+    <div style={{ padding: '2rem' }}>
+      <h1>Welcome to the World of React Router</h1>
+      <p>React Router enables dynamic routing in your React applications.</p>
+      <p>Explore different pages using the navigation bar above.</p>
+    </div>
+  );
+}
+
+export default Home; 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aboutus.js
+import React from 'react';
+
+function Aboutus() {
+  return (
+    <div style={{ padding: '2rem' }}>
+      <h2>About Us</h2>
+      <p>We build web apps using modern technologies like React.</p>
+      <p>Our mission is to create great digital experiences.</p>
+    </div>
+  );
+}
+
+export default Aboutus;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+contact.js
+import React, { Component } from 'react';
+
+class Contact extends Component {
+  render() {
+    return (
+      <div style={{ padding: '2rem' }}>
+        <h2>Got Questions?</h2>
+        <p>We'd love to hear from you! Contact us via email or phone.</p>
+        <ul>
+          <li>Email: <a href="mailto:support@example.com">support@example.com</a></li>
+          <li>Phone: +1 (555) 123-4567</li>
+        </ul>
+      </div>
+    );
+  }
+}
+
+export default Contact;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+index.js
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+import FinalRoute from './FinalRoute';
+import reportWebVitals from './reportWebVitals';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <React.StrictMode>
+    <FinalRoute />
+  </React.StrictMode>
+);
+
+reportWebVitals();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+FinalRoute.js
+import React, { Component } from "react";
+import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import Home from "./Home";
+import Aboutus from "./Aboutus";
+import Contact from "./Contact";
+import "./App.css";
+
+class FinalRoute extends Component {
+  render() {
+    return (
+      <Router>
+        <div className="App">
+          <ul className="App-header">
+            <li>
+              <Link to="/">Home</Link>
+            </li>
+            <li>
+              <Link to="/Aboutus">About Us</Link>
+            </li>
+            <li>
+              <Link to="/Contact">Contact</Link>
+            </li>
+          </ul>
+
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/Aboutus" element={<Aboutus />} />
+            <Route path="/Contact" element={<Contact />} />
+          </Routes>
+        </div>
+      </Router>
+    );
+  }
+}
+
+export default FinalRoute;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+App.js
+import React from 'react';
+import './App.css';
+
+function App() {
+  return (
+    <div className="App">
+      <h1>React Router Example</h1>
+      <p>Use the navigation links to move between pages.</p>
+    </div>
+  );
+}
+
+export default App;
+

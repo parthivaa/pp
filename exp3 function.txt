@@ -1,0 +1,59 @@
+function convertTemperature(celsius){
+return (celsius * 9/5) + 32;
+}
+let currentCelsius=25;
+let fahrenheit=convertTemperature(currentCelsius);
+console.log(currentCelsius + "C is equal to " + fahrenheit +"F");
+
+
+function verifyAge(age){
+return age>=18 ? "adult ":"minor";
+}
+let userAge=21;
+let verificationResult=verifyAge(userAge);
+console.log("The user is :" + verificationResult);
+
+function calculationDiscount(price,discountPercentage){
+return price - (price * discountPercentage / 100);
+}
+let originalPrice=100;
+let discount=20;
+
+let discountedPrice=calculationDiscount(originalPrice,discount);
+console.log("Original Price : $" + originalPrice +", Discounted price: $"+ discountedPrice);
+
+let verifyAge= (age)=> age>=18 ? "Adult" : "Minor";
+console.log(verifyAge(17));//arrw
+
+let convertTemperature=function(celsius){
+return (celsius * 9/5) + 32;
+}
+let currentCelsius=25;
+let fahrenheit=convertTemperature(currentCelsius);
+console.log(currentCelsius + "C is equal to " + fahrenheit +"F");//anon
+
+
+function*calculativeDiscount(price,discountPercentage){
+yield price - (price * discountPercentage / 100);
+}
+let originalPrice=100;
+let discount=20;
+
+let generator=calculativeDiscount(originalPrice,discount);
+let discountedPrice=generator.next().value;
+console.log("Original Price : $" + originalPrice +", Discounted price: $"+ discountedPrice);//gen
+
+function verifyAge(...ages) {
+return ages.map(age => age >= 18 ? "adult" : "minor");
+}
+let results = verifyAge(21, 15);
+console.log(results);//rest
+
+
+
+function verifyAge(age=15) {
+return ( age >= 18 ? "adult" : "minor");
+}
+let results = verifyAge();
+console.log(results);//default
+

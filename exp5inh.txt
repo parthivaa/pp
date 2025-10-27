@@ -1,0 +1,17 @@
+
+class animals {
+constructor(name) {
+this.name=name;
+}
+animalName(){
+return `${this.name}`;
+}
+}
+class pets extends animals {
+constructor(name){
+super(name);
+console.log("Pet class is created");
+}
+}
+let pet1=new pets("ABC");
+console.log(pet1.animalName());
